@@ -14,5 +14,7 @@ ARM な開発用基板として、この基板を採用その理由は値段と 
 
 ちなみに。小型でパワーがあるステッピングモータを探したところ、
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
+を発見。モータが5000円なのは想定通り。
+ + [2相ステッピングモーター用 バイポーラ駆動ドライバ CVD215BR-K](https://www.orientalmotor.co.jp/products/detail.action?hinmei=CVD215BR-K)
 
 ステッピングモータを使って作りたいものがあるので、久しぶりにモータを回すことにする。
