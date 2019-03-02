@@ -17,8 +17,9 @@ L6470(\1800-) はコパルモータにはちょっともったいない。
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
 がよさそう。\5000-
 ## ソフトウェア
-STMicrosystems が用意している
+STMicrosystems が用意している CubeMX を使うと、STM32のペリフェラルを使用するための設定ファイルを自動生成してくれる。
 * [STM32CubeMX](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-configurators-and-code-generators/stm32cubemx.license=1551463314924.product=STM32CubeMX.version=5.1.0.html)
+CubeMXは結構いろいろなIDE用のプロジェクトを作成してくれる。
 
 IDE はいろいろなものが使える。[STM32ソフトウェア開発スイート](https://www.st.com/ja/development-tools/stm32-ides.html?querycriteria=productId=LN1200)にまとめられている。
 
