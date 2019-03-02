@@ -1,0 +1,15 @@
+# 用意するもの
+## ハードウェア
+* [STM32 Nucleo Board STM32F401](http://akizukidenshi.com/catalog/g/gM-07723/)
+* [L6470使用 ステッピングモータードライブキット](http://akizukidenshi.com/catalog/g/gK-07024/)
+* [バイポーラ ステッピングモーター ST-42BYH1004](http://akizukidenshi.com/catalog/g/gP-07600/)
+* [ステッピングモーター用ブラケット B4201](http://akizukidenshi.com/catalog/g/gP-12487/)
+* [ブレッドボード・ジャンパー延長ワイヤ(メス-メス) 15cm青 (10本入)](http://akizukidenshi.com/catalog/g/gP-03476/)
+* [スイッチングACアダプター12V2A STD-12020U](http://akizukidenshi.com/catalog/g/gM-06239/)
+* [2.1mm標準DCジャック⇔スクリュー端子台](http://akizukidenshi.com/catalog/g/gC-08849/)
+
+他に回したい小型ステッピングモータが手元にある。
+* [ステッピングモーター SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)
+* [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)
+
+## ソフトウェア
