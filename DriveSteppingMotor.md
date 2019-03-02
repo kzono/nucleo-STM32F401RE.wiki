@@ -13,7 +13,16 @@
 * [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)\270-
 L6470(\1800-) はコパルモータにはちょっともったいない。
 * [DRV8835使用ステッピング&DCモータドライバモジュール](http://akizukidenshi.com/catalog/g/gK-09848/)\300-
-小さくてハイパワーな奴はオリエンタルモータの
-* []()
-
+小さくてハイパワーな奴は
+ + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
+がよさそう。\5000-
 ## ソフトウェア
+STMicrosystems が用意している
+* [STM32CubeMX](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/stm32-software-development-tools/stm32-configurators-and-code-generators/stm32cubemx.license=1551463314924.product=STM32CubeMX.version=5.1.0.html)
+
+IDE はいろいろなものが使える。[STM32ソフトウェア開発スイート](https://www.st.com/ja/development-tools/stm32-ides.html?querycriteria=productId=LN1200)にまとめられている。
+
+* [System Workbench](http://www.openstm32.org/Downloading%2Bthe%2BSystem%2BWorkbench%2Bfor%2BSTM32%2Binstaller)
+* [TrueSTUDIO](https://atollic.com/truestudio/)
+以前に [CooCox CoIDE](https://github.com/coocox)を使っていたのだが、今(2019年3月）では、おすすめではないらしい。
+
