@@ -9,7 +9,11 @@
 * [2.1mm標準DCジャック⇔スクリュー端子台](http://akizukidenshi.com/catalog/g/gC-08849/)
 
 他に回したい小型ステッピングモータが手元にある。
-* [ステッピングモーター SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)
-* [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)
+* [ステッピングモーター SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)\350-
+* [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)\270-
+L6470(\1800-) はコパルモータにはちょっともったいない。
+* [DRV8835使用ステッピング&DCモータドライバモジュール](http://akizukidenshi.com/catalog/g/gK-09848/)\300-
+小さくてハイパワーな奴はオリエンタルモータの
+* []()
 
 ## ソフトウェア
