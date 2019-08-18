@@ -20,6 +20,40 @@ STM32 は豊富なタイマを持っており、機能が異なる。また、MC
 | 基本タイマ |  TMR6, TMR7 | 入出力を持たない |
 | 汎用タイマ | 16bit:TIM3,TIM4 32bit:TIM2,TIM5 | PWM出力できる |
 | 汎用タイマ | TIM9,TIM10,TIM11 | PWM出力できる |
+
+nucleo STM32F401RE を使って、TIM3を例に説明する。
+
+CubeMXの Clock Configuration タブで、TIM3 のクロックは APB1Timer clocks(MHz) になる。
+この画面の設定はソースコードに次のように反映される。(main.c)
+```
+  /** Initializes the CPU, AHB and APB busses clocks 
+  */
+  RCC_OscInitStruct.OscillatorType = RCC_OSCILLATORTYPE_HSI;
+  RCC_OscInitStruct.HSIState = RCC_HSI_ON;
+  RCC_OscInitStruct.HSICalibrationValue = RCC_HSICALIBRATION_DEFAULT;
+  RCC_OscInitStruct.PLL.PLLState = RCC_PLL_ON;
+  RCC_OscInitStruct.PLL.PLLSource = RCC_PLLSOURCE_HSI;
+  RCC_OscInitStruct.PLL.PLLM = 16;
+  RCC_OscInitStruct.PLL.PLLN = 336;
+  RCC_OscInitStruct.PLL.PLLP = RCC_PLLP_DIV4;
+  RCC_OscInitStruct.PLL.PLLQ = 7;
+
+```
+上記の設定だと、TIM3の入力クロックAPB1Timer clocksは　84MHzとなる。
+このクロックに対し、 TIM3用のプリスケーラと周期を計算する。LEDの点滅周期を1s=点灯時間は 500ms とする。
+```84MHz / プリスケーラ / 周期　 = 2 Hz```
+となるように、プリスケーラと周期の値を設定する。
+``` 84MHz/1000/42000 = 2 Hz ```
+この設定は、ソースコードに次のように反映される。(main.c)
+```
+/* USER CODE END TIM3_Init 1 */
+  htim3.Instance = TIM3;
+  htim3.Init.Prescaler = 999;
+  htim3.Init.CounterMode = TIM_COUNTERMODE_UP;
+  htim3.Init.Period = 42000;
+  htim3.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
+  htim3.Init.AutoReloadPreload = TIM_AUTORELOAD_PRELOAD_DISABLE;
+```
 ## 参考URL
  + [STM32いじってみた(6) タイマー割り込み編](http://blueeyes.sakura.ne.jp/2017/09/16/495/)
  + [STM32における汎用タイマー割り込み](https://www.tnksoft.com/blog/?p=7046)
