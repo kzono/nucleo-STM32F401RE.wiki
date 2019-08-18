@@ -25,3 +25,11 @@ STM32 は豊富なタイマを持っており、機能が異なる。また、MC
  + [STM32における汎用タイマー割り込み](https://www.tnksoft.com/blog/?p=7046)
  + [(自分用メモ)STM32のベーシックタイマー(TIM6/TIM7を使う)](http://gsmcustomeffects.hatenablog.com/entry/2017/03/14/040335)
  + [STM32F303K8 タイマー割り込み 本番](https://ccwo.hatenablog.jp/entry/2017/08/21/171810)
+# PWM
+CPU を使わず（割り込みハンドラを使わない）、タイマのみで出力を切り替える。
+
+ + [STM32のタイマだけを使ってLチカする](https://qiita.com/kanehara/items/89d6a6c8828e7608c177)
+
+# DMA + PWM
+
+ + [STM32のタイマとDMAを組み合わせてLチカする](https://qiita.com/kanehara/items/119b554703bf4273d35b)
