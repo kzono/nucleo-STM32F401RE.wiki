@@ -8,4 +8,8 @@
 がある。
 ## 参考URL
  + [TM32CubeIDEなる新IDEが出た(使用記)](http://blueeyes.sakura.ne.jp/2019/04/28/2308/)
+#　タイマ割り込み
  + [STM32いじってみた(6) タイマー割り込み編](http://blueeyes.sakura.ne.jp/2017/09/16/495/)
+ + [STM32における汎用タイマー割り込み](https://www.tnksoft.com/blog/?p=7046)
+ + [(自分用メモ)STM32のベーシックタイマー(TIM6/TIM7を使う)](http://gsmcustomeffects.hatenablog.com/entry/2017/03/14/040335)
+ + [STM32F303K8 タイマー割り込み 本番](https://ccwo.hatenablog.jp/entry/2017/08/21/171810)
