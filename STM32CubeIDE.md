@@ -8,7 +8,15 @@
 がある。
 ## 参考URL
  + [TM32CubeIDEなる新IDEが出た(使用記)](http://blueeyes.sakura.ne.jp/2019/04/28/2308/)
-#　タイマ割り込み
+# タイマ割り込み
+STM32 のタイマ種類
+| タイマの種類 | タイマ番号  |特徴   |
+|------------|---|---|
+|アドバンスタイマ| TMR1, TMR8 |モータ向けオプションあり|
+| 基本タイマ |  TMR6, TMR7 | 入出力を持たない |
+| 汎用タイマ | 16bit:TMR3,TMR4 32bit:TMR2,TMR5 | PWM出力できる |
+
+## 参考URL
  + [STM32いじってみた(6) タイマー割り込み編](http://blueeyes.sakura.ne.jp/2017/09/16/495/)
  + [STM32における汎用タイマー割り込み](https://www.tnksoft.com/blog/?p=7046)
  + [(自分用メモ)STM32のベーシックタイマー(TIM6/TIM7を使う)](http://gsmcustomeffects.hatenablog.com/entry/2017/03/14/040335)
