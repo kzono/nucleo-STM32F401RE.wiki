@@ -12,14 +12,14 @@
  + [ARM MBED NUCLEO-F401RE](https://os.mbed.com/platforms/ST-Nucleo-F401RE/)
 
 # タイマ割り込み
-STM32 は豊富なタイマを持っており、機能が異なる。
+STM32 は豊富なタイマを持っており、機能が異なる。また、MCUによって個数も異なる。
 
 | タイマの種類 | タイマ番号  |特徴   |
 |---|---|---|
-|アドバンスタイマ| TMR1, TMR8 |モータ向けオプションあり|
+|アドバンスタイマ| TIM1 |モータ向けオプションあり|
 | 基本タイマ |  TMR6, TMR7 | 入出力を持たない |
-| 汎用タイマ | 16bit:TMR3,TMR4 32bit:TMR2,TMR5 | PWM出力できる |
-
+| 汎用タイマ | 16bit:TIM3,TIM4 32bit:TIM2,TIM5 | PWM出力できる |
+| 汎用タイマ | TIM9,TIM10,TIM11 | PWM出力できる |
 ## 参考URL
  + [STM32いじってみた(6) タイマー割り込み編](http://blueeyes.sakura.ne.jp/2017/09/16/495/)
  + [STM32における汎用タイマー割り込み](https://www.tnksoft.com/blog/?p=7046)
