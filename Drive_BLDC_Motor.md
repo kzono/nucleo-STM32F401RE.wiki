@@ -16,6 +16,8 @@ STMicro
 電源電圧と出力電流から、
 
 - [X-NUCLEO-IHM07M1](https://www.st.com/content/st_com/ja/products/ecosystems/stm32-open-development-environment/stm32-nucleo-expansion-boards/stm32-ode-move-actuate-hw/x-nucleo-ihm07m1.html)
+  - Nominal operating voltage range from 8 V to 48 VDC
+  - 2.8 A output peak current (1.4 ARMS)
 - [X-NUCLEO-IHM11M1](https://www.st.com/content/st_com/ja/products/ecosystems/stm32-open-development-environment/stm32-nucleo-expansion-boards/stm32-ode-move-actuate-hw/x-nucleo-ihm11m1.html)
    - Low voltage range from 1.8 V to 10 V
    - Current up to 1.3 Arms
