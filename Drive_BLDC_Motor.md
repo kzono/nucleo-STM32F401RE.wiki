@@ -9,6 +9,8 @@ STMicro
 # ベクトル制御
 - [STM32F4のDACとDMAで正弦波](https://qiita.com/amutou/items/f0b8b6bff411b4cb8d98)
 - [3相全波ブラシレスモータの駆動](https://micro.rohm.com/jp/techweb_motor/knowledge/basics/basics-05/671)
+- [
+31 DACへ直接データ出力 sin/cos波発生 （NVIC,割り込み優先度,GPIO,LED）（割り込みあり）](https://sites.google.com/site/stm32datasheet/home/060-STM32-program-smpls/31-dac-direct-sine-cos)
 
 # ドライバ回路
 - [3相ベクトル制御（FOC）H/W評価ツール](https://www.st.com/ja/applications/industrial-motor-control/3-phase-field-oriented-control-foc.html#hw-evaluation-tools)
