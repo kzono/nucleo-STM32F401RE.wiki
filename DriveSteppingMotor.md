@@ -11,10 +11,13 @@
 他に回したい小型ステッピングモータが手元にある。
 * [ステッピングモーター SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)\350-
 * [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)\270-
+
 L6470(\1800-) はコパルモータにはちょっともったいない。
 * [DRV8835使用ステッピング&DCモータドライバモジュール](http://akizukidenshi.com/catalog/g/gK-09848/)\300-
+
 小さくてハイパワーな奴は
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
+
 がよさそう。\5000-
 ### L6470 ステッピングモータドライバ
 モータ電源電圧は 8V 〜 48V だが、それより低い定格のモータも回せるらしい。モータ電源電圧は８V以上を与え、
