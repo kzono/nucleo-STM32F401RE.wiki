@@ -16,6 +16,24 @@ L6470(\1800-) はコパルモータにはちょっともったいない。
 小さくてハイパワーな奴は
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
 がよさそう。\5000-
+### L6470 ステッピングモータドライバ
+モータ電源電圧は 8V 〜 48V だが、それより低い定格のモータも回せるらしい。モータ電源電圧は８V以上を与え、
+L6470のレジスタ設定で、出力電圧を制御できる。
+- [適合するモーターの電圧は？ 2012-06-18更新](https://strawberry-linux.com/support/12023/1471031)
+```
+このモジュールのモーター電源は８Ｖ～４５Ｖが必要です。L6470がサポートする電圧です。８Ｖ以下はL6470のローボルテージロックアウトが働くので動作しません。モータ電源には必ず８Ｖ以上必要です。
+
+モーターはこの範囲のものが使えますが４Ｖ，３Ｖ以下のものでもパワーのコントロールができますので使用可能です。
+```
+- [STMicro L6470](http://www.ne.jp/asahi/o-family/extdisk/L6470/L6470_Rev7_DSJP.pdf)
+```
+Vout = Vs x Kval
+Vs: モータ電源電圧
+Vout:出力電圧
+Kval: モータ出力係数。レジスタで設定する。
+```
+ということなので、例えば電源電圧 9V, 出力電圧 5V ならば Kval = (5/9)*100(%) = 55.6(%) となる。
+
 ## ソフトウェア
 ### モータ
 [Motor Control Software Development Tools  ](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/motor-control-software-development-tools.html?querycriteria=productId=SC2115)
