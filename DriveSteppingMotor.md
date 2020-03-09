@@ -34,6 +34,12 @@ Kval: モータ出力係数。レジスタで設定する。
 ```
 ということなので、例えば電源電圧 9V, 出力電圧 5V ならば Kval = (5/9)*100(%) = 55.6(%) となる。
 
+|型番 | 定格電圧（V）|Kval(モータ電源電圧 9V)|Kval(モータ電源電圧 12V)|
+|----|------------|---------------|----------------|
+| [バイポーラ ステッピングモーター ST-42BYH1004](http://akizukidenshi.com/catalog/g/gP-07600/)   |  5V | 55.6|500/12=41.6 |
+また、[17PM-K044-AKZ](http://akizukidenshi.com/catalog/g/gP-06578/)だと、定格入力電圧は書いておらず、定格電流が 0.9A と鳴っている。また、1相あたりの抵抗が　5.6Ω　なのでオームの法則から 0.9 x 5.6 = 5.04V となる。
+
+
 ## ソフトウェア
 ### モータ
 [Motor Control Software Development Tools  ](https://my.st.com/content/my_st_com/en/products/development-tools/software-development-tools/motor-control-software-development-tools.html?querycriteria=productId=SC2115)
