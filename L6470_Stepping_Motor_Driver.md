@@ -1,7 +1,7 @@
 # L6470 ステッピングモータドライバ
 ステッピングモータのマイクロステップ駆動までサポートしているスグレモノのドライバー。秋月と StrawberryLinux でドライバモジュールを買える。SPIでコマンドを送り、レジスタを設定することでモータを制御できる。
 
-データシートの日本語訳を作ってくださった方がいるので、[そちら](https://www.dropbox.com/home/%E9%9B%BB%E5%AD%90%E5%B7%A5%E4%BD%9C/SteppingMoter/L6470?preview=L6470_Rev7_DSJP.pdf)を参照する。
+[データシートの日本語訳を作ってくださった方](http://www.ne.jp/asahi/shared/o-family/ElecRoom/AVRMCOM/L6470/L6470_test.html)がいるので、[そちら](https://www.dropbox.com/home/%E9%9B%BB%E5%AD%90%E5%B7%A5%E4%BD%9C/SteppingMoter/L6470?preview=L6470_Rev7_DSJP.pdf)を参照する。
 
 モータ電源電圧は 8V 〜 48V だが、それより低い定格のモータも回せるらしい。モータ電源電圧は８V以上を与え、
 L6470のレジスタ設定で、出力電圧を制御できる。
