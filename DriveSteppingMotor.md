@@ -56,6 +56,9 @@ CubeMXは結構いろいろなIDE用のプロジェクトを作成してくれ�
 ### IDE
 IDE はいろいろなものが使える。[STM32ソフトウェア開発スイート](https://www.st.com/ja/development-tools/stm32-ides.html?querycriteria=productId=LN1200)にまとめられている。
 
+2019年はじめに [CubeMX IDE]() が公開された。STMicroSystems 公式であり、Cube MX + TrueStudio な感じで、これからはこれ一択かもしれない。
+
+以下はもう推奨されない。
 * [System Workbench](http://www.openstm32.org/Downloading%2Bthe%2BSystem%2BWorkbench%2Bfor%2BSTM32%2Binstaller)
 * [TrueSTUDIO](https://atollic.com/truestudio/)
 
