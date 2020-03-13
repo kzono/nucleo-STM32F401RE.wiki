@@ -19,7 +19,7 @@ L6470(\1800-) はコパルモータにはちょっともったいない。
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
 
 がよさそう。\5000-
-### L6470 ステッピングモータドライバ
+### [L6470 ステッピングモータドライバ](L6470_Stepping_Motor_Driver)
 
 
 ## ソフトウェア
