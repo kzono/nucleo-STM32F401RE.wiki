@@ -26,6 +26,8 @@ STMicro
 
 BLDCはRC飛行機やRCカーでよく使われている。
 ## RCカー
+- [タミヤのブラシレスモータ](https://www.tamiya.com/japan/products/54611/index.html)
+品質は安心だが、高い。
 
 ## RC飛行機
 過去に [HobbyKing]()で３つほどBLDCモータを購入している。通常はモータとともに ESCを購入するものらしいが、自分は購入していない。値段だけ見れば [aliExpress](https://ja.aliexpress.com/)が安いが、品質が怪しいので購入はためらわれる。[sparkfun](https://www.sparkfun.com/)や[adafruit](https://www.adafruit.com/)のほうが信用できる。 
