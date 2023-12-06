@@ -31,3 +31,6 @@ BLDCはRC飛行機やRCカーでよく使われている。
 
 ## RC飛行機
 過去に [HobbyKing]()で３つほどBLDCモータを購入している。通常はモータとともに ESCを購入するものらしいが、自分は購入していない。値段だけ見れば [aliExpress](https://ja.aliexpress.com/)が安いが、品質が怪しいので購入はためらわれる。[sparkfun](https://www.sparkfun.com/)や[adafruit](https://www.adafruit.com/)のほうが信用できる。 
+
+- [EMAX BL2215/20](http://atorie-m-m.shop-pro.jp/?pid=21879606)
+- [TURNIGY 2211-1700](https://hobbyking.com/jp_jp/turnigy-2211-brushless-motor-1700kv.html)
