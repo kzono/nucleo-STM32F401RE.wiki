@@ -41,6 +41,8 @@ amazon で格安のものを発見！
 # 大電流用端子
 モータのように大電流を流すときの端子は」 EC3,EC5 と呼ばれるものらしい。
 - [ECシリーズ EC3 オスメスコネクタセット](https://eleshop.jp/shop/g/gLCO31B/)
+
 これらの端子をどうやってケーブルに取り付けるのか？圧着ではなさそう。
+
 -[EC5コネクターでケーブル作成](https://ameblo.jp/citrinerine/entry-12649544373.html)
 
