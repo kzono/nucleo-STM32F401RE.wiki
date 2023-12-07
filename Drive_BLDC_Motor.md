@@ -44,5 +44,6 @@ amazon で格安のものを発見！
 
 これらの端子をどうやってケーブルに取り付けるのか？圧着ではなさそう。
 
+- [EC5コネクタｰの装着方法について](https://rctips.jp/archives/52212767.html)
 - [EC5コネクターでケーブル作成](https://ameblo.jp/citrinerine/entry-12649544373.html)
 
