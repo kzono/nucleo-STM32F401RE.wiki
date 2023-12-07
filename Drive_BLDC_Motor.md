@@ -34,3 +34,7 @@ BLDCはRC飛行機やRCカーでよく使われている。
 
 - [EMAX BL2215/20](http://atorie-m-m.shop-pro.jp/?pid=21879606)
 - [TURNIGY 2211-1700](https://hobbyking.com/jp_jp/turnigy-2211-brushless-motor-1700kv.html)
+
+amazon で格安のものを発見！
+　-[ARCELI 2200KV ブラシレスモーター 2212-6 30A ESC プロペラ RC飛行機パーツ](https://www.amazon.co.jp/dp/B081CW2928)
+ドローンやRC飛行機が世界中で売れまくっているんだろう、量産効果でこの価格になっていると思われる。
