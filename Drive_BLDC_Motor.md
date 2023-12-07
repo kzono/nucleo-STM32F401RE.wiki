@@ -47,3 +47,4 @@ amazon で格安のものを発見！
 - [EC5コネクタｰの装着方法について](https://rctips.jp/archives/52212767.html)
 - [EC5コネクターでケーブル作成](https://ameblo.jp/citrinerine/entry-12649544373.html)
 - [いじわるなEC5コネクタ](https://kub2019.blog.fc2.com/blog-entry-907.html)
+- [【日曜大工】～ＲＣバッテリー～～ジャンプスタータバッテリー～ｅｃ５コネクターのはんだ付け](https://www.youtube.com/watch?v=c_QBpvDvOVI)
