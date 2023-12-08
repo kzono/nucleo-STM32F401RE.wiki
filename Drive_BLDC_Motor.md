@@ -24,6 +24,16 @@ STMicro
    - Low voltage range from 1.8 V to 10 V
    - Current up to 1.3 Arms
 - [X-NUCLEO-IHM17M1](https://www.st.com/ja/ecosystems/x-nucleo-ihm17m1.html)
+- Low voltage range from 1.8 V to 10 V
+- Current up to 1.3 Arms
+- Full overcurrent protection and short-circuit protection
+- Thermal shutdown
+- Compatible with STM32 Nucleo boards
+- Equipped with ST morpho connectors
+- Hall/Encoder motor sensor connector and circuit
+- Potentiometer available for speed regulation
+- RoHS compliant
+
 
 BLDCはRC飛行機やRCカーでよく使われている。
 ## RCカー
