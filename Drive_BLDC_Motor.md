@@ -23,6 +23,7 @@ STMicro
 - [X-NUCLEO-IHM11M1](https://www.st.com/content/st_com/ja/products/ecosystems/stm32-open-development-environment/stm32-nucleo-expansion-boards/stm32-ode-move-actuate-hw/x-nucleo-ihm11m1.html)
    - Low voltage range from 1.8 V to 10 V
    - Current up to 1.3 Arms
+- [X-NUCLEO-IHM17M1](https://www.st.com/ja/ecosystems/x-nucleo-ihm17m1.html)
 
 BLDCはRC飛行機やRCカーでよく使われている。
 ## RCカー
