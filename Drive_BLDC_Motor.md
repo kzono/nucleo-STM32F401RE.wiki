@@ -15,6 +15,9 @@ STMicro
 # ドライバ回路
 - [3相ベクトル制御（FOC）H/W評価ツール](https://www.st.com/ja/applications/industrial-motor-control/3-phase-field-oriented-control-foc.html#hw-evaluation-tools)
 
+- [SparkFun TMC6300搭載3相ブラシレスモータードライバ](https://www.switch-science.com/products/8953?pr_prod_strat=copurchase&pr_rec_id=4efc6b7bb&pr_rec_pid=7782314082502&pr_ref_pid=7782314049734&pr_seq=uniform)
+制御信号はこんぷりめんたりな矩形波をU、V、Wで6つ。
+
 電源電圧と出力電流から、
 
 - [X-NUCLEO-IHM07M1](https://www.st.com/content/st_com/ja/products/ecosystems/stm32-open-development-environment/stm32-nucleo-expansion-boards/stm32-ode-move-actuate-hw/x-nucleo-ihm07m1.html)
