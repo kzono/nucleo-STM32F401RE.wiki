@@ -2,6 +2,12 @@
 電力効率を上げるためにはブラシレスDCモータ、PMSM(Permanent Magnet Synchronous Motor)が良いらしい。
 そして、このモータを駆動するには**ベクトル制御　FOC**が必要らしい。
 
+制御方法には、3通りぐらいあるらしい。
+ - 矩形波制御
+ - 制限は制御
+ - FOC制御
+ - [ブラシレスDCモータ～Ｈブリッジ回路](https://memo.soarcloud.com/%E3%83%96%E3%83%A9%E3%82%B7%E3%83%AC%E3%82%B9dc%E3%83%A2%E3%83%BC%E3%82%BF%EF%BD%9Eh%E3%83%96%E3%83%AA%E3%83%83%E3%82%B8%E5%9B%9E%E8%B7%AF/)
+
 STMicro
 - [モーター制御　リファレンスガイド](https://www.st.com/content/ccc/resource/sales_and_marketing/promotional_material/brochure/bf/aa/d0/60/38/83/43/74/Brochure_Motor_Control.pdf/files/Brochure_Motor_Control.pdf/jcr:content/translations/ja.Brochure_Motor_Control.pdf)
 - [3相ベクトル制御（FOC）リソース](https://www.st.com/ja/applications/industrial-motor-control/3-phase-field-oriented-control-foc.html#resource)
