@@ -27,6 +27,8 @@ STMicro
 - [SparkFun TMC6300搭載3相ブラシレスモータードライバ](https://www.switch-science.com/products/8953?pr_prod_strat=copurchase&pr_rec_id=4efc6b7bb&pr_rec_pid=7782314082502&pr_ref_pid=7782314049734&pr_seq=uniform)
 制御信号はこんぷりめんたりな矩形波をU、V、Wで6つ。
 
+
+
 電源電圧と出力電流から、
 
 - [X-NUCLEO-IHM07M1](https://www.st.com/content/st_com/ja/products/ecosystems/stm32-open-development-environment/stm32-nucleo-expansion-boards/stm32-ode-move-actuate-hw/x-nucleo-ihm07m1.html)
@@ -74,3 +76,8 @@ amazon で格安のものを発見！
 - [EC5コネクターでケーブル作成](https://ameblo.jp/citrinerine/entry-12649544373.html)
 - [いじわるなEC5コネクタ](https://kub2019.blog.fc2.com/blog-entry-907.html)
 - [【日曜大工】～ＲＣバッテリー～～ジャンプスタータバッテリー～ｅｃ５コネクターのはんだ付け](https://www.youtube.com/watch?v=c_QBpvDvOVI)
+# モータードライバー基板
+Nucleo —- ドライバー基板 —- BLDCモーター　という接続になる。少なくとも4種のBLDCモーターが手元にあるので、ひとつのドライバー基板に交換して繋げられるようにしたい。モーターとの接続は、端子台を使うのがよさそう。
+
+大きめの電流を流せるようにec3やec5を使うことも考えたが、手持ちのモータは2Aも流さない小型のものなので、端子台がお手軽だと思った。
+-[ターミナルブロック　３Ｐ　緑　縦](https://akizukidenshi.com/catalog/g/gP-15892/)
