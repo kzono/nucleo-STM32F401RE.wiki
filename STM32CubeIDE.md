@@ -10,6 +10,13 @@
  + [TM32CubeIDEなる新IDEが出た(使用記)](http://blueeyes.sakura.ne.jp/2019/04/28/2308/)
  + [Nucleo-F401RE(mbed)で遊ぶ01: Lチカ](http://thuruthurutoru.hatenablog.com/entry/2015/04/12/143849)
  + [ARM MBED NUCLEO-F401RE](https://os.mbed.com/platforms/ST-Nucleo-F401RE/)
+# レジスタ定義ファイル
+stm32CubeMX　でコード生成した場合、nucleo-F401RE のレジスタ定義ファイルは
+
+```
+/Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f401xe.h
+```
+になる。ファイルがあるフォルダの位置が深い。。。
 
 # タイマ割り込み
 STM32 は豊富なタイマを持っており、機能が異なる。また、MCUによって個数も異なる。
