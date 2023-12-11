@@ -12,11 +12,7 @@ STMicro
 - [モーター制御　リファレンスガイド](https://www.st.com/content/ccc/resource/sales_and_marketing/promotional_material/brochure/bf/aa/d0/60/38/83/43/74/Brochure_Motor_Control.pdf/files/Brochure_Motor_Control.pdf/jcr:content/translations/ja.Brochure_Motor_Control.pdf)
 - [3相ベクトル制御（FOC）リソース](https://www.st.com/ja/applications/industrial-motor-control/3-phase-field-oriented-control-foc.html#resource)
 
-# 3相相補PWM
-- [STM32 nucleoでモータ制御①　三相相補PWM設定&動作確認](https://qiita.com/ichitaSwitch/items/4dd05467d90919b777d8)
-- [【STM32(nucleo)】TIMモジュールでモータ駆動用の三相相補PWM出力＋PWMに同期したAD変換＋BRK信号によるPWM信号遮断機能を構成する方法【PlatformIO】](https://ichitaswitch.com/tim-pwm-brk-adc/)
-- [Cortex-M4F(Nucleo-F446REボード)で、三相相補PWMを二系統使う](https://magnolia-tech.jp/post-2510/)
-- [STM32F303k8+HALで相補PWM生成を試した](https://qiita.com/r_u__r_u/items/c71ce07071a8c8673428)
+# [3相相補PWM](https://github.com/kzono/nucleo-STM32F401RE/wiki/3Phase_Complementary_PWM)
 
 
 # ベクトル制御
