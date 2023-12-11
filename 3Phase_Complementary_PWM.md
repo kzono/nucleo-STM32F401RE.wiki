@@ -14,7 +14,9 @@ TIM1 の概要
 ```
 「デッドタイム（トランジスタの貫通電流を防ぐため）を挿入した相補PWM」を生成できる。さすが！素晴らしい！
 
+Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.com/digital-power-converter-basics-using-dspic33-digital-signal-controllers/693874)より
 
+![デッドタイムありの相補PWM](https://microchip.wdfiles.com/local--files/pwr3101:pwm-edge-center-aligned-modes/center-aligned-pwm-configuration.png)
 
 - [STM32 nucleoでモータ制御①　三相相補PWM設定&動作確認](https://qiita.com/ichitaSwitch/items/4dd05467d90919b777d8)
 - [【STM32(nucleo)】TIMモジュールでモータ駆動用の三相相補PWM出力＋PWMに同期したAD変換＋BRK信号によるPWM信号遮断機能を構成する方法【PlatformIO】](https://ichitaswitch.com/tim-pwm-brk-adc/)
