@@ -11,3 +11,10 @@
 # DCモータドライバ
 
 - [TB6612使用 Dual DCモータドライブキット](https://akizukidenshi.com/catalog/g/gK-11219/)
+
+# 参考URL
+
+- [STM32　 モーター制御 X-Cube-MCSDKを使おう　準備編](https://qiita.com/usashirou/items/9aa311654e2aa859a9a2)
+- [STのモータ制御開発キットで『自力で』モータを回す　Vol.1 強制転流](https://qiita.com/motorcontrolman/items/5a9c17008314f0224ef9)
+- [STのモータ制御開発キットで『自力で』モータを回す　Vol.2 電流検出](https://qiita.com/motorcontrolman/items/c24666e3d0fb258a080f)
+- [【STM32】無償のRAMモニターJ-Scopeを使おう](https://qiita.com/motorcontrolman/items/c1910c5a51fb29a700fd)
