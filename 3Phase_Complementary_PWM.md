@@ -51,4 +51,7 @@ Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.c
 センタアラインモードで、比較レジスタとカウンタ値が一致したときの出力を「反転」に設定すれば、PWM出力になる。
 （リファレンスマニュアル 12.3.10 PWM モード）
 
+## 相補出力とデッドタイム挿入
+RM0368 12.3.11 を参照すること。
+
 (U, V, W)の3相は 120°位相がずれているはず。
