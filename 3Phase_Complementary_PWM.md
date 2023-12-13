@@ -22,3 +22,9 @@ Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.c
 - [【STM32(nucleo)】TIMモジュールでモータ駆動用の三相相補PWM出力＋PWMに同期したAD変換＋BRK信号によるPWM信号遮断機能を構成する方法【PlatformIO】](https://ichitaswitch.com/tim-pwm-brk-adc/)
 - [Cortex-M4F(Nucleo-F446REボード)で、三相相補PWMを二系統使う](https://magnolia-tech.jp/post-2510/)
 - [STM32F303k8+HALで相補PWM生成を試した](https://qiita.com/r_u__r_u/items/c71ce07071a8c8673428)
+
+# クロックの設定
+![STM32F401RE_block_diagram](https://github.com/kzono/nucleo-STM32F401RE/assets/5336084/09313add-fb49-43ad-a97d-d5129f663f0f)
+
+高機能タイマ TIM1 を使う。TIM1 は　APB2につながっている。
+-[Nucleo-F401REのクロック関係ハードウエア](https://jhalfmoon.com/dbc/2023/03/28/micropython%E7%9A%84%E5%8D%88%E7%9D%A198-stm32%E7%89%88%E3%80%81nucleo%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A%E3%82%92%E8%A6%8B%E7%9B%B4%E3%81%99/)
