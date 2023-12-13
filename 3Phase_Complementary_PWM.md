@@ -27,6 +27,13 @@ Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.c
 ![STM32F401RE_block_diagram](https://github.com/kzono/nucleo-STM32F401RE/assets/5336084/09313add-fb49-43ad-a97d-d5129f663f0f)
 
 高機能タイマ TIM1 を使う。TIM1 は　APB2につながっている。HSI RC は内蔵RC発振回路で 16MHz。プリスケーラ等の設定で、TIM1のクロックは 16MHz になっている。CubeMX の Clock Configuration の図で設定値はわかる。自動生成したコードから、構造体の設定値もわかる（はず）。しかし、どのレジスタのどのビットが対応するのかは、ハードウェアマニュアルとレジスタを定義したヘッダファイルを見ないと明確にはならない。
+## TIM1 のレジスタ
+4種類ある。
+ - カウンタレジスタ(TIMx_CNT)
+ - プリスケーラレジスタ(TIMx_PSC)
+ - 自動再ロードレジスタ(TIMx_ARR)
+ - 繰り返しカウンタレジスタ(TIMx_RCR)
+自動再ロードレジスタの値がカウント値の上限となる。自動再ロードレジスタとカウンタレジスタの値を比較し、カウンタレジスタの値が自動再ロードレジスタの値を超えると、オーバーフローのイベントが発生する。アップカウントモードだとカウンタレジスタの値を 0 にリセットするし、アップダウンモードだとカウントダウンに切り替わる。
 
 -[Nucleo-F401REのクロック関係ハードウエア](https://jhalfmoon.com/dbc/2023/03/28/micropython%E7%9A%84%E5%8D%88%E7%9D%A198-stm32%E7%89%88%E3%80%81nucleo%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A%E3%82%92%E8%A6%8B%E7%9B%B4%E3%81%99/)
 ![nucleoF401RE_clock_config_16MHz](https://github.com/kzono/nucleo-STM32F401RE/assets/5336084/6e1d6399-a6a5-4fa9-8a8f-0838c0b00e20)
@@ -36,5 +43,9 @@ Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.c
 - 割り込みのタイミングを決めるカウント数。デッドタイムを考慮して2種類必要。
 参考URLにしたがって、周期を 10kHz のセンタアラインモードを考える。16MHz のクロックをカウントして10kHz になれば良いので、
 16MHz/10kHz = 16000カウント。0 から 8000 までカウントアップ、8000 から 0 までカウントダウン。
+レジスタにこのカウンタと、オートリロードのせっていをすれば、カウントアップとカウントダウンするはず。
+
+### 出力比較（output compare）モード
+カウント値が特定の値になったとき、タイマピンの出力を Hi or Low に切り替えるときにこのモードを使う。
 
 (U, V, W)の3相は 120°位相がずれているはず。
