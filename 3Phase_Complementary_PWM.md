@@ -30,4 +30,11 @@ Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.c
 
 -[Nucleo-F401REのクロック関係ハードウエア](https://jhalfmoon.com/dbc/2023/03/28/micropython%E7%9A%84%E5%8D%88%E7%9D%A198-stm32%E7%89%88%E3%80%81nucleo%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%83%E3%82%AF%E8%A8%AD%E5%AE%9A%E3%82%92%E8%A6%8B%E7%9B%B4%E3%81%99/)
 ![nucleoF401RE_clock_config_16MHz](https://github.com/kzono/nucleo-STM32F401RE/assets/5336084/6e1d6399-a6a5-4fa9-8a8f-0838c0b00e20)
+ ## センタアラインモード
+相補PWMを出力するための設定を考える。
+- 周期を決めるカウント数
+- 割り込みのタイミングを決めるカウント数。デッドタイムを考慮して2種類必要。
+参考URLにしたがって、周期を 10kHz のセンタアラインモードを考える。16MHz のクロックをカウントして10kHz になれば良いので、
+16MHz/10kHz = 16000カウント。
 
+(U, V, W)の3相は 120°位相がずれているはず。
