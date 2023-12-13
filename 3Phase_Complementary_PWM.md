@@ -54,4 +54,9 @@ Microchip Technology [PWM Edge, Center Aligned Modes](https://skills.microchip.c
 ## 相補出力とデッドタイム挿入
 RM0368 12.3.11 を参照すること。
 
+## 6ステップPWM
 (U, V, W)の3相は 120°位相がずれているはず。
+
+- [BLDCモーターへの最も効果的なコミュテーションの方法は何でしょうか。](https://jp.cuidevices.com/blog/what-is-the-most-effective-way-to-commutate-a-bldc-motor)
+- [DCブラシレスモータを制御する際の PWMによる影響を理解する](https://www.portescap.com/ja-JP/%E3%83%AA%E3%82%BD%E3%83%BC%E3%82%B9/%E5%B0%8F%E5%9E%8B%E3%83%A2%E3%83%BC%E3%82%BF%E4%BB%95%E6%A7%98%E3%82%92%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-/%E3%83%9B%E3%83%AF%E3%82%A4%E3%83%88%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC/dc%E3%83%96%E3%83%A9%E3%82%B7%E3%83%AC%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%BF%E3%82%92%E5%88%B6%E5%BE%A1%E3%81%99%E3%82%8B%E9%9A%9B%E3%81%AE-pwm%E3%81%AB%E3%82%88%E3%82%8B%E5%BD%B1%E9%9F%BF%E3%82%92%E7%90%86%E8%A7%A3%E3%81%99%E3%82%8B)
+
