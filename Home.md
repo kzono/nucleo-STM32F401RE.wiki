@@ -4,6 +4,10 @@ ARM な開発用基板として、この基板を採用その理由は値段と 
 
 実際に試してみて驚いたが、エムベッドはとても使いやすい。組み込みソフトウェア開発の最初の敷居をものすごく下げることができる。
 
+## STM32 マイコンの型番ネーミングルール
+ - [STM32製品品名ルール](https://www.stmcu.jp/naming/)
+ - [ICパッケージの種類](https://www.chip1stop.com/sp/knowledge/045_types-of-ic-packages)
+
 # ステッピングモータを回す
 昔、ステッピングモータを回したことがある。秋月で買った多摩精機のもの[多摩川 2相ステッピングモーター TS3103N124](https://www.originalmind.co.jp/useds/44647)とコパルの小型のもの[SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)だ。[FUTABAのドライバIC TA7291P (2個入)](http://akizukidenshi.com/catalog/g/gI-02001/)を使って蛇の目基板にはんだ付けしてドライブ回路を作った。思い出した。マイクロマウスをつくるために H8/3069 で作った。
 ~~マイコンはたぶん AVR を使ったはず。~~
