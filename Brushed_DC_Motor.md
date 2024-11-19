@@ -16,6 +16,12 @@
 DRV8835のモジュールならば、模型用マブチモータを回せる！（模型用小型マブチモータは乾電池で回せるように 1.5V 又は3.0V）
 また、ロジック電源としてUSBの5V を使える！　こちらのほうが使いやすそう。
 
+# モータ用電源
+ - [スイッチングACアダプター 3V2A AD-A030P200](https://akizukidenshi.com/catalog/g/g115507/)
+ - [2.1mm標準DCジャック⇔スクリュー端子台](https://akizukidenshi.com/catalog/g/g108849/)
+
+2.1mm標準DCジャック⇔スクリュー端子台とDRV8835使用DCモータードライブキットをケーブル（例えば [コネクター付コード 2P(D) 赤黒](https://akizukidenshi.com/catalog/g/g105682/)のコネクタ部分を切り落として）で接続すればよい。
+
 # 参考URL
 
 - [STM32　 モーター制御 X-Cube-MCSDKを使おう　準備編](https://qiita.com/usashirou/items/9aa311654e2aa859a9a2)
