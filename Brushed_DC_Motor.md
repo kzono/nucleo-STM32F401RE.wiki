@@ -16,6 +16,13 @@
 DRV8835のモジュールならば、模型用マブチモータを回せる！（模型用小型マブチモータは乾電池で回せるように 1.5V 又は3.0V）
 また、ロジック電源としてUSBの5V を使える！　こちらのほうが使いやすそう。
 
+DRV8835のモジュールとマイコンは
+
+- [ブレッドボード・ジャンパーワイヤ 15cm白](https://akizukidenshi.com/catalog/g/g102936/)
+- [ブレッドボード・ジャンパー延長ワイヤ(メス-メス) 15cm青](https://akizukidenshi.com/catalog/g/g103476/)
+
+で接続すればよい。
+
 # モータ用電源
  - [スイッチングACアダプター 3V2A AD-A030P200](https://akizukidenshi.com/catalog/g/g115507/)
  - [2.1mm標準DCジャック⇔スクリュー端子台](https://akizukidenshi.com/catalog/g/g108849/)
