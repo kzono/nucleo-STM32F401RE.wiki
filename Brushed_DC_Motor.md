@@ -12,6 +12,7 @@
 
 - [TB6612使用 Dual DCモータドライブキット](https://akizukidenshi.com/catalog/g/gK-11219/)
 - [DRV8835使用DCモータードライブキット](https://akizukidenshi.com/catalog/g/g110346/)モータ電源2～11V、ロジック電源2V～7V
+
 DRV8835のモジュールならば、模型用マブチモータを回せる！（模型用小型マブチモータは乾電池で回せるように 1.5V 又は3.0V）
 また、ロジック電源としてUSBの5V を使える！　こちらのほうが使いやすそう。
 
