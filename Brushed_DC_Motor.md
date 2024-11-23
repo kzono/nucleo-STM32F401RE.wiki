@@ -29,6 +29,13 @@ DRV8835のモジュールとマイコンは
 
 2.1mm標準DCジャック⇔スクリュー端子台とDRV8835使用DCモータードライブキットをケーブル（例えば [コネクター付コード 2P(D) 赤黒](https://akizukidenshi.com/catalog/g/g105682/)のコネクタ部分を切り落として）で接続すればよい。
 
+FA-130RA ならば、消費電力が500mA程度なので、ブレッドボードでもなんとかなりそう。その場合は、
+ - [スイッチングACアダプター 5V2A](https://akizukidenshi.com/catalog/g/g111996/)
+ - [ブレッドボード用2.1mm標準DCジャックDIP化キット](https://akizukidenshi.com/catalog/g/g105148/)
+ - [低損失CMOS三端子レギュレーター 2.5V500mA NJU7223F25](https://akizukidenshi.com/catalog/g/g110085/)
+ - [低損失CMOS三端子レギュレーター 1.8V500mA NJU7223F18](https://akizukidenshi.com/catalog/g/g110084/)
+の組合せでよさそう。
+
 # 参考URL
 
 - [STM32　 モーター制御 X-Cube-MCSDKを使おう　準備編](https://qiita.com/usashirou/items/9aa311654e2aa859a9a2)
