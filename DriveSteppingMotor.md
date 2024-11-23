@@ -32,6 +32,12 @@ L6470(\1800-) はコパルモータにはちょっともったいない。==>　
  - [ステッピングモーターの種類とその特徴](https://emb.macnica.co.jp/articles/16819/)
 
 ユニポーラの場合、逆起電力対策として、（クランプダイオードとツェナーダイオード）のセットを4つ外付けする必要があるらしい。
+ - [ダイオードを使用したクランプ回路とは？原理や動作について](https://detail-infomation.com/diode-clamping-circuit/)
+ - [静電気放電保護用ダイオード（ESD保護ダイオード）の電気的特性について教えてください。](https://toshiba.semicon-storage.com/jp/semiconductor/knowledge/faq/diode_tvs-diodes/what-are-the-typical-electrical-characteristics-of-esd-protection-diodes-dynamic-resistance-and-clamp-voltage.html)
+ - [【電気電子回路】クランプ回路の原理と用途：ダイオードで過電圧や静電気からICを保護](https://denkikouji.fukulabo-e9.com/2019/12/191228_clampcircuit/)
+ - []()
+ - []()
+
 
 
 ### [L6470 ステッピングモータドライバ](L6470_Stepping_Motor_Driver)
