@@ -31,6 +31,7 @@ L6470(\1800-) はコパルモータにはちょっともったいない。==>　
  - [ステッピングモータードライブICの使い方](https://www.pulsemotor.com/feature/steppingmotordrive.html)
  - [ステッピングモーターの種類とその特徴](https://emb.macnica.co.jp/articles/16819/)
 
+ユニポーラの場合、逆起電力対策として、ダイオードを4つ外付けする必要があるらしい。
 
 
 ### [L6470 ステッピングモータドライバ](L6470_Stepping_Motor_Driver)
