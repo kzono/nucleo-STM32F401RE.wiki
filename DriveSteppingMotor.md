@@ -11,6 +11,8 @@
 他に回したい小型ステッピングモータが手元にある。
 * [ステッピングモーター SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)\350-
 * [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)\270-
+秋月で、さらに安価なものを見つけた。
+* [ユニポーラー ステッピングモーター 28BYJ-48 5V](https://akizukidenshi.com/catalog/g/g113256/)
 
 L6470(\1800-) はコパルモータにはちょっともったいない。==>　そもそも SPG27-1101 はユニポーラだった！
 * [DRV8835使用ステッピング&DCモータドライバモジュール](http://akizukidenshi.com/catalog/g/gK-09848/)\300- ==> これもバイポーラ用。
