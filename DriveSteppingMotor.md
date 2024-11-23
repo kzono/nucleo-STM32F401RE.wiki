@@ -19,10 +19,10 @@ L6470(\1800-) はコパルモータにはちょっともったいない。==>　
 * [DRV8835使用ステッピング&DCモータドライバモジュール](http://akizukidenshi.com/catalog/g/gK-09848/)\300- ==> これもバイポーラ用。
 
 ユニポーラ用を探してみた。
-* 日本無線　[ステッピングモータードライバーIC NJW4350D](https://akizukidenshi.com/catalog/g/g114716/) DIP
+* 日本無線　[ステッピングモータードライバーIC NJW4350D](https://akizukidenshi.com/catalog/g/g114716/) DIP package
 * 東芝　[ステッピングモータードライバーIC TB6615PG](https://akizukidenshi.com/catalog/g/g115886/)
 * 東芝　[ステッピングモータードライバーIC TB67S158NG](https://akizukidenshi.com/catalog/g/g114832/)
-* サンケン　[2相ステッピングモータードライバー ユニポーラー駆動用 SLA7078MPRT](https://akizukidenshi.com/catalog/g/g108015/)
+* サンケン　[2相ステッピングモータードライバー ユニポーラー駆動用 SLA7078MPRT](https://akizukidenshi.com/catalog/g/g108015/) ZIP package
 
 小さくてハイパワーな奴は
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
