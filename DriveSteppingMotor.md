@@ -12,13 +12,21 @@
 * [ステッピングモーター SPG27-1101](http://akizukidenshi.com/catalog/g/gP-11839/)\350-
 * [コパルステッピングモーター SPG20-1332](http://akizukidenshi.com/catalog/g/gP-05710/)\270-
 
-L6470(\1800-) はコパルモータにはちょっともったいない。
+L6470(\1800-) はコパルモータにはちょっともったいない。==>　そもそも SPG27-1101 はユニポーラだった！
 * [DRV8835使用ステッピング&DCモータドライバモジュール](http://akizukidenshi.com/catalog/g/gK-09848/)\300-
 
 小さくてハイパワーな奴は
  + オリエンタルモータ[PKP225D15A2](https://www.orientalmotor.co.jp/products/detail.action?hinmei=PKP225D15A2&seriesCd=GCG0)
 
 がよさそう。\5000-
+
+
+【モータの仕組みなど参考となるサイト】
+ - [ステッピングモータードライブICの使い方](https://www.pulsemotor.com/feature/steppingmotordrive.html)
+ - [ステッピングモーターの種類とその特徴](https://emb.macnica.co.jp/articles/16819/)
+
+
+
 ### [L6470 ステッピングモータドライバ](L6470_Stepping_Motor_Driver)
 STMicroSystems のL6740　というステッピングモータドライバ IC がかなり良さそう。
 比較的安価で高性能（マイクロステップ駆動をサポート！）なモジュールを秋月と StrawberryLinux で買える。
